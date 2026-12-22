@@ -281,6 +281,11 @@ export const CONTENT = {
         helper: 'Opens WhatsApp directly to +91 85268 57215 with your inquiry pre-filled.',
         errorMsg: 'Please enter your name and a brief project note before sending.',
       },
+      founderCard: {
+        name: 'Naveenkumar',
+        role: 'Founder, SD AI Studio',
+        note: 'Replies quickly on WhatsApp & Email',
+      },
       cards: {
         whatsapp: 'WhatsApp Chat',
         phone: 'Direct Call',
@@ -550,6 +555,11 @@ export const CONTENT = {
         submitLabel: 'WhatsApp-ல் அனுப்புக',
         helper: 'உங்கள் தகவல்களுடன் +91 85268 57215 எண்ணுக்கு WhatsApp திறக்கும்.',
         errorMsg: 'தயவுசெய்து உங்கள் பெயரையும் திட்ட விவரத்தையும் உள்ளிடவும்.',
+      },
+      founderCard: {
+        name: 'நவீன்குமார் (Naveenkumar)',
+        role: 'நிறுவனர், SD AI Studio',
+        note: 'WhatsApp & மின்னஞ்சலில் விரைவாகப் பதிலளிப்பார்',
       },
       cards: {
         whatsapp: 'WhatsApp அரட்டை',

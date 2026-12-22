@@ -179,6 +179,51 @@ export default function ContactSection({ content }) {
             transition={{ duration: 0.55, delay: 0.1 }}
             className="flex flex-col gap-4 lg:col-span-5"
           >
+            {/* Founder Contact Intro Card */}
+            <div className="relative overflow-hidden rounded-2xl glass-panel p-5 shadow-card-3d">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-cyan-500/15 blur-2xl"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-10 -left-10 h-28 w-28 rounded-full bg-violet-500/15 blur-2xl"
+              />
+              <div className="relative z-10 flex items-center gap-4">
+                <div className="relative shrink-0">
+                  <div
+                    className="h-20 w-20 rounded-full p-[2.5px] sm:h-[88px] sm:w-[88px]"
+                    style={{
+                      background: 'linear-gradient(135deg, #8B5CF6 0%, #22D3EE 100%)',
+                      boxShadow: '0 0 28px -4px rgba(139, 92, 246, 0.55), 0 0 18px -6px rgba(34, 211, 238, 0.5)',
+                    }}
+                  >
+                    <img
+                      src="/founder.png"
+                      alt="Naveenkumar, Founder of SD AI Studio"
+                      loading="lazy"
+                      className="h-full w-full rounded-full bg-slate-900 object-cover object-top"
+                    />
+                  </div>
+                  <span
+                    aria-hidden="true"
+                    className="absolute bottom-1 right-1 h-3.5 w-3.5 rounded-full border-2 border-[#0B1120] bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <h3 className="font-display text-lg font-extrabold tracking-tight text-white sm:text-xl">
+                    {contact.founderCard.name}
+                  </h3>
+                  <p className="mt-0.5 text-xs font-semibold text-cyan-300">
+                    {contact.founderCard.role}
+                  </p>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-300/90">
+                    {contact.founderCard.note}
+                  </p>
+                </div>
+              </div>
+            </div>
+
             <a
               href={CONTACT.whatsappPrefilledUrl}
               target="_blank"
