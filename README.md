@@ -6,7 +6,7 @@ Modern, interactive single-page website for **SD AI Studio** (founded by **Navee
 - **Interactive 3D Hero Scene** — Lightweight Three.js neural network wireframe sphere with orbital rings and floating glowing geometric nodes that respond to pointer movement, drag rotation, and scroll parallax, with an automatic CSS 3D fallback if WebGL is unavailable.
 - **3D Tilt Glassmorphism Cards** — Subtle perspective tilt, depth shadows, and cursor-tracked specular highlights across Services, Live Case Studies, and Founder credentials.
 - **Bilingual Toggle (English / தமிழ்)** — Instant language switch in the sticky navigation bar.
-- **WhatsApp-Integrated Project Inquiry Form** — Opens a pre-filled WhatsApp inquiry directly to `+91 80567 79502`.
+- **WhatsApp-Integrated Project Inquiry Form** — Opens a pre-filled WhatsApp inquiry directly to `+91 85268 57215`.
 - **Persistent Floating Action Buttons** — Quick WhatsApp chat and direct call buttons always reachable on mobile and desktop.
 - **Performance & Deployment Ready** — Split vendor chunks (`three`, `motion`, `vendor`), reduced-motion support, mobile geometry scaling, SEO & Open Graph tags, and `vercel.json` included.
 

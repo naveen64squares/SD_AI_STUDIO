@@ -1,14 +1,14 @@
 export const CONTACT = {
   brand: 'SD AI Studio',
   founder: 'Naveenkumar',
-  phoneDisplay: '+91 80567 79502',
-  phoneHref: 'tel:+918056779502',
-  whatsappNumber: '918056779502',
-  whatsappUrl: 'https://wa.me/918056779502',
+  phoneDisplay: '+91 85268 57215',
+  phoneHref: 'tel:+918526857215',
+  whatsappNumber: '918526857215',
+  whatsappUrl: 'https://wa.me/918526857215',
   whatsappPrefilledUrl:
-    "https://wa.me/918056779502?text=Hi%20Naveenkumar,%20I'd%20like%20to%20discuss%20a%20project%20with%20SD%20AI%20Studio.",
-  email: 'naveen64squares@gmail.com',
-  emailHref: 'mailto:naveen64squares@gmail.com',
+    "https://wa.me/918526857215?text=Hi%20Naveenkumar,%20I'd%20like%20to%20discuss%20a%20project%20with%20SD%20AI%20Studio.",
+  email: 'sdaistudio29@gmail.com',
+  emailHref: 'mailto:sdaistudio29@gmail.com',
   linkedin: 'https://linkedin.com/in/naveen64squares',
   github: 'https://github.com/naveen64squares',
   locationEn: 'Coimbatore, Tamil Nadu, India',
@@ -278,7 +278,7 @@ export const CONTENT = {
         detailsPlaceholder:
           'Briefly describe your business, goals, and ideal timeline...',
         submitLabel: 'Send via WhatsApp',
-        helper: 'Opens WhatsApp directly to +91 80567 79502 with your inquiry pre-filled.',
+        helper: 'Opens WhatsApp directly to +91 85268 57215 with your inquiry pre-filled.',
         errorMsg: 'Please enter your name and a brief project note before sending.',
       },
       cards: {
@@ -297,7 +297,7 @@ export const CONTENT = {
     },
     fab: {
       whatsappTitle: 'Chat on WhatsApp',
-      callTitle: 'Call +91 80567 79502',
+      callTitle: 'Call +91 85268 57215',
     },
   },
 
@@ -548,7 +548,7 @@ export const CONTENT = {
         detailsLabel: 'திட்ட விவரங்கள்',
         detailsPlaceholder: 'உங்கள் வணிகம், இலக்குகள் மற்றும் கால அளவைச் சுருக்கமாக எழுதவும்...',
         submitLabel: 'WhatsApp-ல் அனுப்புக',
-        helper: 'உங்கள் தகவல்களுடன் +91 80567 79502 எண்ணுக்கு WhatsApp திறக்கும்.',
+        helper: 'உங்கள் தகவல்களுடன் +91 85268 57215 எண்ணுக்கு WhatsApp திறக்கும்.',
         errorMsg: 'தயவுசெய்து உங்கள் பெயரையும் திட்ட விவரத்தையும் உள்ளிடவும்.',
       },
       cards: {
@@ -567,7 +567,7 @@ export const CONTENT = {
     },
     fab: {
       whatsappTitle: 'WhatsApp-ல் பேசுங்கள்',
-      callTitle: 'அழைக்க +91 80567 79502',
+      callTitle: 'அழைக்க +91 85268 57215',
     },
   },
 };
