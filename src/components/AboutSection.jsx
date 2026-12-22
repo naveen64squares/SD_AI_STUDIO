@@ -64,10 +64,13 @@ export default function AboutSection({ content, lang }) {
               </div>
 
               <div className="relative z-10 flex items-center gap-4">
-                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400 p-[2px] shadow-glow">
-                  <div className="flex h-full w-full items-center justify-center rounded-[14px] bg-[#060b19] font-display text-2xl font-extrabold text-white">
-                    NK
-                  </div>
+                <div className="h-20 w-20 shrink-0 rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-cyan-400 p-[2px] shadow-glow">
+                  <img
+                    src="/founder.png"
+                    alt="Naveenkumar, Founder of SD AI Studio"
+                    loading="lazy"
+                    className="h-full w-full rounded-[14px] bg-[#060b19] object-cover object-top"
+                  />
                 </div>
                 <div>
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-cyan-200">
