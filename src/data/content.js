@@ -1,3 +1,23 @@
+import { DE_FR_LOCALES } from './locales/de_fr.js';
+import { ES_PT_RU_LOCALES } from './locales/es_pt_ru.js';
+import { HI_AR_LOCALES } from './locales/hi_ar.js';
+import { CJK_LOCALES } from './locales/cjk.js';
+
+export const LANGUAGES = [
+  { code: 'en', shortCode: 'EN', nativeName: 'English', englishName: 'English', dir: 'ltr' },
+  { code: 'de', shortCode: 'DE', nativeName: 'Deutsch', englishName: 'German', dir: 'ltr' },
+  { code: 'fr', shortCode: 'FR', nativeName: 'Français', englishName: 'French', dir: 'ltr' },
+  { code: 'ta', shortCode: 'TA', nativeName: 'தமிழ்', englishName: 'Tamil', dir: 'ltr' },
+  { code: 'hi', shortCode: 'HI', nativeName: 'हिन्दी', englishName: 'Hindi', dir: 'ltr' },
+  { code: 'es', shortCode: 'ES', nativeName: 'Español', englishName: 'Spanish', dir: 'ltr' },
+  { code: 'pt', shortCode: 'PT', nativeName: 'Português', englishName: 'Portuguese', dir: 'ltr' },
+  { code: 'ar', shortCode: 'AR', nativeName: 'العربية', englishName: 'Arabic', dir: 'rtl' },
+  { code: 'zh', shortCode: 'ZH', nativeName: '中文', englishName: 'Simplified Chinese', dir: 'ltr' },
+  { code: 'ja', shortCode: 'JA', nativeName: '日本語', englishName: 'Japanese', dir: 'ltr' },
+  { code: 'ko', shortCode: 'KO', nativeName: '한국어', englishName: 'Korean', dir: 'ltr' },
+  { code: 'ru', shortCode: 'RU', nativeName: 'Русский', englishName: 'Russian', dir: 'ltr' },
+];
+
 export const CONTACT = {
   brand: 'SD AI Studio',
   founder: 'Naveenkumar',
@@ -41,6 +61,7 @@ export const CONTENT = {
       ],
       cta: 'Book a Free Call',
       toggleLabel: 'தமிழ்',
+      switchLanguageLabel: 'Select language',
     },
     hero: {
       badge: 'AI-First Web Studio • Coimbatore, India',
@@ -225,6 +246,7 @@ export const CONTENT = {
       title: 'Built by an Engineer, Educator & AI Automation Specialist',
       name: 'Naveenkumar',
       role: 'Founder, SD AI Studio',
+      location: 'Coimbatore, Tamil Nadu, India',
       credentials:
         'B.E. in Electronics and Communication Engineering | Certified AI Automation & Digital Workforce Specialist',
       bio: 'I bridge engineering discipline with real-world communication. After a decade coaching chess players and guiding families, I know how to listen closely, simplify complexity, and deliver systems people genuinely love using.',
@@ -298,6 +320,7 @@ export const CONTENT = {
       tagline: 'Modern websites, custom web portals & AI automation engineered for measurable business growth.',
       quickLinksTitle: 'Quick Links',
       connectTitle: 'Connect',
+      location: 'Coimbatore, Tamil Nadu, India',
       copyright: '© 2026 SD AI Studio. Built in Coimbatore for the world.',
     },
     fab: {
@@ -317,6 +340,7 @@ export const CONTENT = {
       ],
       cta: 'இலவச ஆலோசனை',
       toggleLabel: 'EN',
+      switchLanguageLabel: 'மொழியைத் தேர்ந்தெடுக்கவும்',
     },
     hero: {
       badge: 'AI-முதன்மை வலை வடிவமைப்பு ஸ்டுடியோ • கோயம்புத்தூர்',
@@ -501,6 +525,7 @@ export const CONTENT = {
       title: 'பொறியாளர், பயிற்சியாளர் & AI ஆட்டோமேஷன் நிபுணர்',
       name: 'நவீன்குமார் (Naveenkumar)',
       role: 'நிறுவனர், SD AI Studio',
+      location: 'கோயம்புத்தூர், தமிழ்நாடு, இந்தியா',
       credentials:
         'B.E. மின்னணு மற்றும் தொடர்பியல் பொறியியல் | சான்றளிக்கப்பட்ட AI ஆட்டோமேஷன் & டிஜிட்டல் பணியாளர் நிபுணர்',
       bio: 'பொறியியல் துல்லியத்தையும் 10 ஆண்டுகால தொடர்பாடல் அனுபவத்தையும் இணைத்து செயல்படுகிறேன். சிக்கலான தொழில்நுட்பங்களை எளிதாக்கி, வணிகத்திற்கு உண்மையாகப் பயன்படும் அமைப்புகளை உருவாக்குவதே எமது நோக்கம்.',
@@ -573,6 +598,7 @@ export const CONTENT = {
       tagline: 'வணிக வளர்ச்சிக்கான நவீன இணையதளங்கள், வெப் போர்ட்டல்கள் & AI ஆட்டோமேஷன்.',
       quickLinksTitle: 'விரைவு இணைப்புகள்',
       connectTitle: 'தொடர்புக்கு',
+      location: 'கோயம்புத்தூர், தமிழ்நாடு, இந்தியா',
       copyright: '© 2026 SD AI Studio. கோயம்புத்தூரில் உலகிற்காக உருவாக்கப்பட்டது.',
     },
     fab: {
@@ -580,4 +606,8 @@ export const CONTENT = {
       callTitle: 'அழைக்க +91 85268 57215',
     },
   },
+  ...DE_FR_LOCALES,
+  ...ES_PT_RU_LOCALES,
+  ...HI_AR_LOCALES,
+  ...CJK_LOCALES,
 };

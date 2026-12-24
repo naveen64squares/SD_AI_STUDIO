@@ -7,7 +7,7 @@ export default function Footer({ content }) {
 
   return (
     <footer className="border-t border-slate-800/80 bg-[#020617]/95">
-      <div className="mx-auto max-w-7xl px-4 pb-28 pt-12 sm:px-6 sm:pb-16 sm:pr-24 lg:px-8 lg:pr-28">
+      <div className="mx-auto max-w-7xl px-4 pb-28 pt-12 sm:px-6 sm:pb-16 sm:pe-24 lg:px-8 lg:pe-28">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <BrandLogo />
@@ -72,14 +72,14 @@ export default function Footer({ content }) {
                 <Github className="h-4 w-4" />
               </a>
             </div>
-            <p className="mt-4 text-xs text-slate-500">{CONTACT.phoneDisplay}</p>
-            <p className="mt-1 text-xs text-slate-500">{CONTACT.email}</p>
+            <p dir="ltr" className="mt-4 w-fit text-xs text-slate-500">{CONTACT.phoneDisplay}</p>
+            <p dir="ltr" className="mt-1 w-fit text-xs text-slate-500">{CONTACT.email}</p>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+        <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500 sm:flex-row sm:text-start">
           <p>{footer.copyright}</p>
-          <p>{CONTACT.locationEn}</p>
+          <p>{footer.location || CONTACT.locationEn}</p>
         </div>
       </div>
     </footer>

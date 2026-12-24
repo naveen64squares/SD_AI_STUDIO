@@ -237,7 +237,7 @@ export default function ContactSection({ content }) {
                 <div className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
                   {contact.cards.whatsapp}
                 </div>
-                <div className="mt-0.5 font-display text-lg font-bold text-white group-hover:text-emerald-200">
+                <div dir="ltr" className="mt-0.5 w-fit font-display text-lg font-bold text-white group-hover:text-emerald-200">
                   {CONTACT.phoneDisplay}
                 </div>
               </div>
@@ -254,7 +254,7 @@ export default function ContactSection({ content }) {
                 <div className="text-xs font-semibold uppercase tracking-wider text-indigo-300">
                   {contact.cards.phone}
                 </div>
-                <div className="mt-0.5 font-display text-lg font-bold text-white group-hover:text-indigo-200">
+                <div dir="ltr" className="mt-0.5 w-fit font-display text-lg font-bold text-white group-hover:text-indigo-200">
                   {CONTACT.phoneDisplay}
                 </div>
               </div>
@@ -271,7 +271,7 @@ export default function ContactSection({ content }) {
                 <div className="text-xs font-semibold uppercase tracking-wider text-cyan-300">
                   {contact.cards.email}
                 </div>
-                <div className="mt-0.5 truncate text-base font-bold text-white group-hover:text-cyan-200">
+                <div dir="ltr" className="mt-0.5 w-fit truncate text-base font-bold text-white group-hover:text-cyan-200">
                   {CONTACT.email}
                 </div>
               </div>

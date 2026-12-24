@@ -39,7 +39,7 @@ export default function BrandLogo({ compact = false }) {
       </span>
       {!compact && (
         <span className="flex flex-col leading-none">
-          <span className="font-display text-[17px] font-extrabold tracking-tight text-white">
+          <span className="whitespace-nowrap font-display text-[17px] font-extrabold tracking-tight text-white">
             SD <span className="bg-gradient-to-r from-indigo-400 via-violet-300 to-cyan-300 bg-clip-text text-transparent">AI</span> Studio
           </span>
         </span>

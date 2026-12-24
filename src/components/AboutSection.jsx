@@ -13,7 +13,7 @@ import { CONTACT } from '../data/content.js';
 
 const BADGE_ICONS = [GraduationCap, Award, Crown, Users];
 
-export default function AboutSection({ content, lang }) {
+export default function AboutSection({ content }) {
   const { about } = content;
 
   return (
@@ -82,7 +82,7 @@ export default function AboutSection({ content, lang }) {
                   </h3>
                   <div className="mt-1 inline-flex items-center gap-1 text-xs text-slate-400">
                     <MapPin className="h-3.5 w-3.5 text-cyan-400" />
-                    <span>{lang === 'en' ? CONTACT.locationEn : CONTACT.locationTa}</span>
+                    <span>{about.location || CONTACT.locationEn}</span>
                   </div>
                 </div>
               </div>

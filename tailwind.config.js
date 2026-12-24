@@ -9,8 +9,22 @@ export default {
         surface: '#0F172A',
       },
       fontFamily: {
-        display: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'Inter', 'sans-serif'],
-        sans: ['Inter', '"Noto Sans Tamil"', 'system-ui', 'sans-serif'],
+        display: [
+          '"Plus Jakarta Sans"',
+          '"Noto Sans Tamil"',
+          '"Noto Sans Devanagari"',
+          '"Noto Sans Arabic"',
+          'Inter',
+          'sans-serif',
+        ],
+        sans: [
+          'Inter',
+          '"Noto Sans Tamil"',
+          '"Noto Sans Devanagari"',
+          '"Noto Sans Arabic"',
+          'system-ui',
+          'sans-serif',
+        ],
       },
       boxShadow: {
         glow: '0 0 40px -10px rgba(99, 102, 241, 0.45)',

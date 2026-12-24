@@ -21,7 +21,7 @@ function WebsiteMockup({ url }) {
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
         </div>
-        <div className="mx-2 flex-1 truncate rounded-md border border-slate-700/60 bg-slate-950/90 px-2.5 py-0.5 text-[10px] font-medium text-slate-400">
+        <div dir="ltr" className="mx-2 flex-1 truncate rounded-md border border-slate-700/60 bg-slate-950/90 px-2.5 py-0.5 text-left text-[10px] font-medium text-slate-400">
           https://{url}
         </div>
       </div>
@@ -111,7 +111,7 @@ function PortalMockup({ url }) {
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
         </div>
-        <div className="mx-2 flex-1 truncate rounded-md border border-slate-700/60 bg-slate-950/90 px-2.5 py-0.5 text-[10px] font-medium text-cyan-300/90">
+        <div dir="ltr" className="mx-2 flex-1 truncate rounded-md border border-slate-700/60 bg-slate-950/90 px-2.5 py-0.5 text-left text-[10px] font-medium text-cyan-300/90">
           https://{url}
         </div>
       </div>
@@ -257,7 +257,7 @@ export default function PortfolioSection({ content }) {
                 </ul>
 
                 <div className="relative z-10 mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800/80 pt-5">
-                  <span className="truncate text-xs font-medium text-slate-400">
+                  <span dir="ltr" className="truncate text-xs font-medium text-slate-400">
                     {project.displayUrl}
                   </span>
                   <a
